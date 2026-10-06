@@ -1,0 +1,16 @@
+.DS_Store
+.build/
+bin/
+dist/
+*.app/
+*.dSYM/
+*.log
+*.pid
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.mobileprovision
+DerivedData/
+xcuserdata/
