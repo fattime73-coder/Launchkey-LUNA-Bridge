@@ -14,3 +14,13 @@ dist/
 *.mobileprovision
 DerivedData/
 xcuserdata/
+
+# Local Xcode state and private credentials
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.pfx
+client_secret*.json
+credentials*.json
+secrets.json
+.netrc
